@@ -1,0 +1,18 @@
+# Local research and licensed source assets
+/internal/
+/private/
+/dist/
+*.pak
+*.ucas
+*.utoc
+*.uasset
+*.umap
+*.fbx
+*.blend*
+*.glb
+*.gltf
+*.zip
+*.log
+*.sav
+.DS_Store
+__pycache__/
